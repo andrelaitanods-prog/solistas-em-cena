@@ -79,15 +79,15 @@ h2{font-size:clamp(2.5rem,5.4vw,4.6rem);line-height:1.02;letter-spacing:-.025em;
 .abre::before{width:60vw;height:60vw;right:-12vw;top:-14vw;background:radial-gradient(circle,rgba(231,214,189,.95),rgba(231,214,189,0) 68%);animation:deriva 22s ease-in-out infinite alternate}
 .abre::after{width:70vw;height:46vw;left:-24vw;top:16%;background:radial-gradient(circle,rgba(75,5,23,.95),rgba(75,5,23,0) 70%)}
 @keyframes deriva{to{transform:translate(-9vw,7vw) scale(1.12)}}
-.cena{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);align-items:end;gap:1rem;min-height:min(47rem,94vh)}
+.cena{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:end;gap:1rem;min-height:min(47rem,94vh)}
 .fala{align-self:center;padding-block:clamp(6.5rem,10vw,8.5rem) clamp(3rem,6vw,5rem);display:grid;gap:clamp(1.4rem,2.4vw,2rem);position:relative;z-index:2}
 h1{font-size:clamp(3.7rem,9.6vw,8.6rem);line-height:.9;letter-spacing:-.03em;margin:0}
 h1 span{display:block}
 h1 .cidade{font-size:.3em;line-height:1;letter-spacing:-.02em;margin-top:.55em;font-weight:700;color:var(--foco)}
-.violinista{position:relative;align-self:center;justify-self:center;width:min(100%,29rem);z-index:1;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.logo-anim::before{content:"";position:absolute;inset:-14%;border-radius:50%;background:radial-gradient(circle,rgba(231,199,154,.55),rgba(231,199,154,0) 64%);animation:aura 5s ease-in-out infinite;pointer-events:none}
+.violinista{position:relative;align-self:center;justify-self:center;width:min(100%,34rem);z-index:1;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.logo-anim::before{content:"";position:absolute;inset:-10% -18%;border-radius:50%;background:radial-gradient(closest-side,rgba(58,6,16,.72),rgba(58,6,16,.4) 58%,rgba(58,6,16,0));animation:aura 5s ease-in-out infinite;pointer-events:none}
 @keyframes aura{0%,100%{opacity:.55;transform:scale(.96)}50%{opacity:1;transform:scale(1.04)}}
-.emblema{position:relative;display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 28px 40px rgba(42,7,16,.55));font-family:var(--texto);font-weight:300;animation:surge 1.2s cubic-bezier(.16,1,.3,1) both}
+.emblema{position:relative;display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 6px 14px rgba(42,7,16,.6));font-family:var(--texto);font-weight:300;animation:surge 1.2s cubic-bezier(.16,1,.3,1) both}
 @keyframes surge{from{transform:scale(.9);opacity:0}}
 .emblema .tr{stroke-dasharray:1;stroke-dashoffset:1;animation:desenha 1.7s cubic-bezier(.65,0,.35,1) forwards}
 .emblema .t3{animation-duration:2.4s;animation-delay:.35s}.emblema .t1{animation-delay:.8s}.emblema .t2{animation-delay:1.05s}.emblema .t3b{animation-delay:1.5s}.emblema .t4{animation-delay:2.1s;animation-duration:1.2s}
@@ -362,7 +362,7 @@ blockquote{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.42;color:var(--co
   .cena{grid-template-columns:minmax(0,1fr);min-height:0;gap:0}
   .fala{padding-block:6.5rem 1rem}
   h1{font-size:clamp(3.9rem,19.5vw,8rem)}
-  .violinista{width:min(78vw,19rem);justify-self:center;margin:1.5rem auto 1rem}
+  .violinista{width:min(84vw,22rem);justify-self:center;margin:1.5rem auto 1rem}
   .fala .btn{flex:1 1 100%}
   .zap{bottom:calc(5.6rem + env(safe-area-inset-bottom,0px));right:calc(.8rem + env(safe-area-inset-right,0px));min-height:3.1rem;padding:.45rem 1.05rem .45rem .85rem}
   .zap svg{width:1.6rem;height:1.6rem}
@@ -422,15 +422,15 @@ span[data-em-breve]{display:inline!important}div[data-em-breve]{display:grid!imp
       </div>
       <div class="violinista logo-anim" id="logo-anim">
         <div class="brilhos" aria-hidden="true"><i style="--x:18%;--d:0s;--t:7s;--s:5px"></i><i style="--x:32%;--d:2.2s;--t:9s;--s:3px"></i><i style="--x:47%;--d:4.1s;--t:8s;--s:4px"></i><i style="--x:61%;--d:1.3s;--t:10s;--s:3px"></i><i style="--x:74%;--d:3.3s;--t:7.5s;--s:5px"></i><i style="--x:86%;--d:5.2s;--t:9s;--s:3px"></i><i style="--x:25%;--d:6.1s;--t:8.5s;--s:4px"></i><i style="--x:55%;--d:7.4s;--t:9.5s;--s:3px"></i></div>
-        <svg class="emblema" viewBox="0 0 300 300" role="img" aria-label="Logotipo Solistas em Cena: um violino cujo corpo desenha a letra S">
+        <svg class="emblema" viewBox="40 14 220 262" role="img" aria-label="Logotipo Solistas em Cena: um violino cujo corpo desenha a letra S">
   <defs><linearGradient id="luzFeixe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7c79a" stop-opacity=".04"/><stop offset="1" stop-color="#e7c79a" stop-opacity=".5"/></linearGradient><linearGradient id="luzCorda" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0"><stop offset="0" stop-color="#e7c79a"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#f1e3cf"/></linearGradient>
     <radialGradient id="emFundo" cx="50%" cy="38%" r="65%"><stop offset="0" stop-color="#8e1a2e"/><stop offset=".6" stop-color="#6b0c1c"/><stop offset="1" stop-color="#3a0610"/></radialGradient>
     <linearGradient id="emOuro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e7cd"/><stop offset=".5" stop-color="#e7c79a"/><stop offset="1" stop-color="#c8955a"/></linearGradient>
     <radialGradient id="emBrilho"><stop offset="0" stop-color="#fff6e3" stop-opacity=".95"/><stop offset="1" stop-color="#fff6e3" stop-opacity="0"/></radialGradient>
     <filter id="emLuz" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <circle cx="150" cy="150" r="146" fill="url(#emFundo)"/>
-  <circle class="em-anel" cx="150" cy="150" r="138" fill="none" stroke="url(#emOuro)" stroke-width=".9" opacity=".55"/>
+  
+  
   <g class="em-desenho" fill="none" stroke="url(#emOuro)" stroke-linecap="round" stroke-linejoin="round" filter="url(#emLuz)" transform="translate(150 118) scale(1.12) translate(-104 -106)">
     <path class="tr t1" pathLength="1" stroke-width="1.6" d="M100 31C93 31 89 25 91.5 19.5C94 13.5 103 11.5 107.5 16C111.5 20 108.5 26 103.5 25.5C99.8 25.1 99.5 20.5 102.6 19.9"/>
     <path class="tr t2" pathLength="1" stroke-width="1.3" d="M96 30V48M104 30V48M96 34.5H90.5M104 39.5H109.5M96 44H90.5M104 30.5H109.5"/>
@@ -448,7 +448,7 @@ span[data-em-breve]{display:inline!important}div[data-em-breve]{display:grid!imp
   <path class="em-reflexo" pathLength="1" fill="none" stroke="url(#emBrilho)" stroke-width="4" stroke-linecap="round" transform="translate(150 118) scale(1.12) translate(-104 -106)" d="M133 74C124 58 92 56 79 72C66 88 76 104 96 114C118 125 140 136 137 162C134.5 184 112 196 92 190C80 186.5 73 178 74 168"/>
   <g class="em-nome" fill="#f1e3cf" text-anchor="middle">
     <text x="150" y="244" font-size="27" letter-spacing="7">SOLISTAS</text>
-    <text x="150" y="264" font-size="10.5" letter-spacing="5">EM CENA</text>
+    <text x="150" y="264" font-size="11" letter-spacing="5" font-weight="400">EM CENA</text>
     <path d="M84 260.5H104M196 260.5H216" stroke="#e7c79a" stroke-width=".8"/>
   </g>
 </svg>
