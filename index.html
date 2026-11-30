@@ -70,8 +70,8 @@ h2{font-size:clamp(2.5rem,5.4vw,4.6rem);line-height:1.02;letter-spacing:-.025em;
 .topo nav{display:flex;align-items:center;gap:1.4rem;font-weight:600;font-size:1rem}
 .topo nav a{text-decoration:none;padding-block:.5rem}
 .topo nav a:hover{text-decoration:underline}
-.topo nav a:last-child{background:var(--tinta);color:#fff;border-radius:999px;padding:.6rem 1.2rem}
-.topo nav a:last-child:hover{background:var(--cobalto);text-decoration:none}
+.topo nav a.cta{background:var(--tinta);color:#fff;border-radius:999px;padding:.6rem 1.2rem}
+.topo nav a.cta:hover{background:var(--cobalto);text-decoration:none}
 
 /* abertura */
 .abre{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:linear-gradient(180deg,#4b0517 0%,#840725 30%,#900a2d 58%,#b8545f 76%,#d9a38c 89%,#f1e3cf 100%);padding-bottom:var(--folha)}
@@ -366,6 +366,10 @@ blockquote{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.42;color:var(--co
   .idades{grid-template-columns:repeat(4,auto);font-size:clamp(3.2rem,15.5vw,6.6rem)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+/* DOAÇÃO OCULTA por enquanto: para mostrar de novo, apague as duas linhas abaixo */
+[data-doacao]{display:none!important}
+.atalhos{grid-template-columns:1fr!important}
 </style>
 </head>
 <body>
@@ -375,7 +379,7 @@ blockquote{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.42;color:var(--co
 <div class="topo">
       <strong>Solistas em Cena</strong>
       <nav aria-label="Seções">
-        <a href="#projeto">O projeto</a><a href="#etapas">Etapas</a><a href="#aulas">Aulas gratuitas</a><a href="#maestro">Maestro</a><a href="#assistentes">Assistentes</a><a href="#onde">Onde estamos</a><a href="#pix">Faça sua doação</a>
+        <a href="#projeto">O projeto</a><a href="#etapas">Etapas</a><a href="#aulas">Aulas gratuitas</a><a href="#maestro">Maestro</a><a href="#assistentes">Assistentes</a><a href="#onde">Onde estamos</a><a href="#pix" data-doacao>Faça sua doação</a><a href="#participar" data-tocar class="cta">Quero tocar</a>
       </nav>
     </div>
 
@@ -387,7 +391,7 @@ blockquote{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.42;color:var(--co
         <p class="lead">Um projeto que incentiva novos talentos, de qualquer idade, a melhorar o estudo do instrumento através de obras solistas. <b>Participar é gratuito.</b></p>
         <div class="acoes">
           <a class="btn btn-cheio btn-maior" href="#participar" data-tocar>Quero tocar</a>
-          <a class="btn btn-claro btn-maior" href="#pix">Faça sua doação</a>
+          <a class="btn btn-claro btn-maior" href="#pix" data-doacao>Faça sua doação</a>
         </div>
         <div class="etiquetas"><a class="perto" href="#onde"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="11.5"/><path d="M16 9.5V16L20.5 19"/></svg><span>Ensaios: sábados, 13h30 às 15h</span></a><a class="perto" href="#onde"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 29C16 29 26 20 26 12.5A10 10 0 0 0 6 12.5C6 20 16 29 16 29Z"/><circle cx="16" cy="12.5" r="3.6"/></svg><span>Pertinho do metrô Santa Cruz</span></a><a class="perto" href="https://www.instagram.com/solistas_em_cena/" aria-label="Instagram do projeto: @solistas_em_cena"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="22" height="22" rx="7"/><circle cx="16" cy="16" r="5"/><path d="M22 10h.01"/></svg><span>@solistas_em_cena</span></a></div>
       </div>
@@ -554,7 +558,7 @@ blockquote{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.42;color:var(--co
   </div>
 </section>
 
-<section class="doar faixa" id="doar">
+<section class="doar faixa" id="doar" data-doacao>
   <div class="miolo">
     <div class="doar-texto">
       <h2>Nem os músicos nem o maestro recebem</h2>
@@ -693,7 +697,7 @@ blockquote{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.42;color:var(--co
 
 <a class="zap" href="https://wa.me/5513991700808?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Solistas%20em%20Cena%20S%C3%A3o%20Paulo." aria-label="Dúvidas? Fale pelo WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 27L6.8 20.6A11.2 11.2 0 1 1 11.4 25.2Z"/><path d="M12 11.5C11.4 15.5 16 20.6 20.4 20.2L21.6 17.8L18.6 16.4L17.2 17.8C15.8 17.2 14.8 16.2 14.2 14.8L15.6 13.4L14.3 10.4Z"/></svg><span>Dúvidas?</span></a>
 
-<nav class="atalhos" aria-label="Participar ou doar"><a class="toca" href="#participar" data-tocar>Quero tocar</a><a class="doa" href="#pix">Faça sua doação</a></nav>
+<nav class="atalhos" aria-label="Participar ou doar"><a class="toca" href="#participar" data-tocar>Quero tocar</a><a class="doa" href="#pix" data-doacao>Faça sua doação</a></nav>
 
 <footer class="rodape"><div class="miolo"><p>Solistas em Cena São Paulo. Um projeto do Instituto Padre Pio – Missão Chagas &amp; Rosas.</p></div></footer>
 
