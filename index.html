@@ -66,6 +66,9 @@ h2{font-size:clamp(2.5rem,5.4vw,4.6rem);line-height:1.02;letter-spacing:-.025em;
 
 /* barra flutuante */
 .topo{position:fixed;z-index:20;top:calc(.8rem + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 1.5rem - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px));display:flex;align-items:center;gap:1.8rem;padding:.4rem .4rem .4rem 1.4rem;border-radius:999px;background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);box-shadow:0 14px 40px -18px rgba(42,7,16,.6);white-space:nowrap}
+.apoie{display:inline-flex;align-items:center;gap:.4rem;font-weight:700;font-size:.95rem;text-decoration:none;padding:.45rem .95rem .45rem .75rem;border-radius:999px;background:var(--luz);color:var(--tinta);margin-left:-.6rem}
+.apoie svg{width:1rem;height:1rem;color:#840725}
+.apoie:hover{background:#f1e3cf}
 .topo strong{font-family:var(--titulo);font-weight:800;letter-spacing:-.02em}
 .topo nav{display:flex;align-items:center;gap:1.4rem;font-weight:600;font-size:1rem}
 .topo nav a{text-decoration:none;padding-block:.5rem}
@@ -303,6 +306,8 @@ button.grande[aria-expanded="true"] svg{transform:rotate(90deg)}
 }
 
 /* instituto e maestro */
+#instituto{padding-bottom:var(--vao)}
+#instituto .instituto{margin-bottom:0}
 .instituto{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:clamp(1.75rem,5vw,4rem);align-items:center;padding:clamp(1.5rem,4vw,3rem);margin-bottom:clamp(3.5rem,8vw,6rem);border-radius:2rem;background:#fff;box-shadow:0 0 0 1px rgba(231,214,189,.9),0 24px 60px -36px rgba(78,43,16,.55)}
 .instituto-logo{display:block;width:100%;height:auto;border-radius:50%}
 .instituto-texto{display:grid;gap:1.1rem;justify-items:start}
@@ -334,7 +339,7 @@ blockquote{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.42;color:var(--co
 .equipe a,.quem figcaption a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:700}
 
 /* onde */
-.onde{color:var(--claro);padding-bottom:var(--vao);background:radial-gradient(44rem 26rem at 100% 42%,rgba(176,38,63,.3),transparent 70%),radial-gradient(56rem 38rem at 0% 0%,rgba(166,108,41,.45),transparent 70%),var(--noite)}
+.onde{color:var(--claro);background:radial-gradient(44rem 26rem at 100% 42%,rgba(176,38,63,.3),transparent 70%),radial-gradient(56rem 38rem at 0% 0%,rgba(166,108,41,.45),transparent 70%),var(--noite)}
 .onde .miolo{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:2.5rem clamp(2rem,6vw,5rem);align-items:end}
 .metro{display:flex;align-items:center;gap:1.1rem;margin-top:1.75rem}
 .metro svg{flex:none;width:3.6rem;height:3.6rem;padding:.6rem;border-radius:1.1rem;background:var(--luz);color:var(--tinta)}
@@ -367,7 +372,7 @@ blockquote{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.42;color:var(--co
   .zap{bottom:calc(5.6rem + env(safe-area-inset-bottom,0px));right:calc(.8rem + env(safe-area-inset-right,0px));min-height:3.1rem;padding:.45rem 1.05rem .45rem .85rem}
   .zap svg{width:1.6rem;height:1.6rem}
   .topo nav{display:none}
-  .topo{padding:.55rem 1.4rem}
+  .topo{padding:.4rem .4rem .4rem 1.4rem}
   .atalhos{position:fixed;z-index:20;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.7rem max(.8rem,env(safe-area-inset-right,0px)) calc(.7rem + env(safe-area-inset-bottom,0px)) max(.8rem,env(safe-area-inset-left,0px));background:rgba(248,245,239,.86);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 -14px 40px -22px rgba(42,7,16,.7)}
   .atalhos a{display:flex;align-items:center;justify-content:center;min-height:3.4rem;border-radius:999px;font-weight:700;font-size:1.03rem;text-decoration:none;text-align:center;line-height:1.15;padding:.4rem .5rem}
   .atalhos .toca{background:linear-gradient(100deg,#382116,#840725);color:#fff}
@@ -403,8 +408,9 @@ span[data-em-breve]{display:inline!important}div[data-em-breve]{display:grid!imp
 <a class="pular" href="#projeto">Ir para o conteúdo</a>
 <div class="topo">
       <strong>Solistas em Cena</strong>
+      <a class="apoie" href="#doar"><svg viewBox="0 0 32 32" aria-hidden="true" fill="currentColor"><path d="M16 27.5S4 20.2 4 11.8A6.3 6.3 0 0 1 16 9a6.3 6.3 0 0 1 12 2.8C28 20.2 16 27.5 16 27.5Z"/></svg>Apoie</a>
       <nav aria-label="Seções">
-        <a href="#projeto">O projeto</a><a href="#etapas">Etapas</a><a href="#aulas">Aulas gratuitas</a><a href="#maestro">Maestro</a><a href="#assistentes">Assistentes</a><a href="#onde">Onde estamos</a><a href="#pix" data-doacao>Faça sua doação</a><a href="#participar" data-tocar class="cta">Quero tocar</a>
+        <a href="#projeto">O projeto</a><a href="#aulas">Aulas gratuitas</a><a href="#maestro">Maestro</a><a href="#assistentes">Assistentes</a><a href="#etapas">Etapas</a><a href="#onde">Onde estamos</a><a href="#pix" data-doacao>Faça sua doação</a><a href="#participar" data-tocar class="cta">Quero tocar</a>
       </nav>
     </div>
 
@@ -516,6 +522,83 @@ span[data-em-breve]{display:inline!important}div[data-em-breve]{display:grid!imp
   </div>
 </section>
 
+<section class="aulas faixa" id="aulas">
+  <div class="miolo">
+    <div class="aulas-texto">
+      <h2>Aulas gratuitas de cordas</h2>
+      <div class="lead">
+        <p>Estamos organizando aulas gratuitas de violino, viola, violoncelo e contrabaixo a partir de 2027, para pessoas de todas as idades.</p>
+        <p>Não tem instrumento? Isso não vai impedir você de começar: estamos comprando instrumentos, do nosso próprio bolso e com a ajuda de doações, para você usar durante as aulas.</p>
+      </div>
+    </div>
+    <div class="escolha" role="group" aria-label="Escolha o instrumento">
+      <button type="button" data-inst="violino" aria-pressed="true">Violino</button><button type="button" data-inst="viola" aria-pressed="false">Viola</button><button type="button" data-inst="violoncelo" aria-pressed="false">Violoncelo</button><button type="button" data-inst="contrabaixo" aria-pressed="false">Contrabaixo</button>
+    </div>
+    <div class="braco" id="braco"></div>
+    <p class="dica">Escolha o instrumento e toque nas cordas para ouvir.</p>
+    <button class="grande grande-luz" id="abrir-aula" type="button" aria-expanded="false" aria-controls="form-aula"><span><b>Quero aula gratuita</b><i>Entre na lista de interesse. Os dias e horários serão definidos conforme a procura.</i></span><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16H27M18 7L27 16L18 25"/></svg></button>
+    <form class="form" id="form-aula" novalidate hidden>
+      <p class="form-intro">Esta é uma lista de interesse e ainda não garante a vaga. Entraremos em contato pelo WhatsApp.</p>
+      <div class="campo"><label for="a-nome">Nome de quem quer aprender</label><input id="a-nome" name="nome" autocomplete="name" required maxlength="120"></div>
+      <div class="campo"><label for="a-fone">WhatsApp com DDD</label><input id="a-fone" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required maxlength="30" placeholder="(11) 90000-0000"></div>
+      <div class="campo"><label for="a-idade">Idade</label><input id="a-idade" name="idade" type="number" inputmode="numeric" min="3" max="110" required></div>
+      <div class="campo"><label for="a-inst">Instrumento desejado</label><select id="a-inst" name="instrumento" required><option value="">Escolha</option><option>Violino</option><option>Viola</option><option>Violoncelo</option><option>Contrabaixo</option><option>Ainda não sei</option></select></div>
+      <fieldset class="campo inteiro"><legend>Já tem o instrumento?</legend><div class="fichas"><label class="ficha"><input type="radio" name="temInstrumento" value="Sim"><span>Sim</span></label><label class="ficha"><input type="radio" name="temInstrumento" value="Não" checked><span>Não</span></label></div></fieldset>
+      <fieldset class="campo inteiro"><legend>Em que dias você pode?</legend><div class="fichas"><label class="ficha"><input type="checkbox" name="dias" value="Segunda"><span>Segunda</span></label><label class="ficha"><input type="checkbox" name="dias" value="Terça"><span>Terça</span></label><label class="ficha"><input type="checkbox" name="dias" value="Quarta"><span>Quarta</span></label><label class="ficha"><input type="checkbox" name="dias" value="Quinta"><span>Quinta</span></label><label class="ficha"><input type="checkbox" name="dias" value="Sexta"><span>Sexta</span></label><label class="ficha"><input type="checkbox" name="dias" value="Sábado"><span>Sábado</span></label><label class="ficha"><input type="checkbox" name="dias" value="Domingo"><span>Domingo</span></label></div></fieldset>
+      <fieldset class="campo inteiro"><legend>Em que períodos?</legend><div class="fichas"><label class="ficha"><input type="checkbox" name="periodos" value="Manhã"><span>Manhã</span></label><label class="ficha"><input type="checkbox" name="periodos" value="Tarde"><span>Tarde</span></label><label class="ficha"><input type="checkbox" name="periodos" value="Noite"><span>Noite</span></label></div></fieldset>
+      <div class="responsavel inteiro" id="a-resp" hidden>
+        <p>Como a pessoa é menor de 18 anos, precisamos do contato do responsável.</p>
+        <div class="campo"><label for="a-rnome">Nome do responsável</label><input id="a-rnome" name="responsavel" maxlength="120"></div>
+        <div class="campo"><label for="a-rfone">WhatsApp do responsável</label><input id="a-rfone" name="responsavelWhatsapp" type="tel" inputmode="tel" maxlength="30"></div>
+      </div>
+      <div class="mel" aria-hidden="true"><label>Não preencha<input name="site" tabindex="-1" autocomplete="off"></label></div>
+      <label class="aceite inteiro"><input type="checkbox" id="a-aceite" required><span id="a-aceite-texto">Autorizo o projeto a guardar estes dados para organizar as aulas e falar comigo. Posso pedir para apagar quando quiser.</span></label>
+      <p class="erro inteiro" id="a-erro" role="alert" hidden></p>
+      <button class="pix-copiar inteiro" id="a-enviar" type="submit"><b>Entrar na lista</b></button>
+      <p class="duvida inteiro">Ficou com dúvida? <a href="https://wa.me/5513991700808?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Solistas%20em%20Cena%20S%C3%A3o%20Paulo.">Pergunte no WhatsApp</a></p>
+    </form>
+    <div class="form pronto" id="aula-pronto" hidden tabindex="-1"><h3 id="p-titulo"></h3><p id="p-texto"></p><a class="pix-copiar" id="p-zap" href="https://wa.me/5513991700808"><b>Abrir o WhatsApp</b></a></div>
+  </div>
+</section>
+
+<section class="quem faixa" id="maestro">
+  <div class="miolo">
+    <div class="maestro">
+    <figure>
+      <img src="img/maestro.jpg" width="760" height="949" alt="Maestro André Laitano, de terno escuro e óculos, segurando a batuta">
+      <figcaption><strong>André Laitano</strong>Regente, arranjador e pesquisador em Musicologia<br><a href="https://www.instagram.com/andrelaitanooficial/">@andrelaitanooficial</a></figcaption>
+    </figure>
+    <div class="quem-texto">
+      <h2>Maestro</h2>
+      <blockquote>É um projeto que nasce de um desejo pessoal — uma forma de retribuir e agradecer a todos os músicos que contribuíram (e ainda contribuem) com a minha formação como regente.</blockquote>
+      <p style="max-width:38em">Atua entre São Paulo e o Vale do Paraíba à frente de orquestras, corais e projetos que aproximam o público da música de concerto.</p>
+      <dl class="bio">
+        <div><dt>Formação</dt><dd>Licenciatura em Música (UNISANTOS), bacharelado em Regência e mestrado em Musicologia (UNESP), doutorando em Musicologia (USP).</dd></div>
+        <div><dt>Hoje</dt><dd>Coral Saúde (São Paulo); Projeto Solistas em Cena, Camerata de Cordas (São Paulo); coordenador do Laboratório de Cordas do Instituto Padre Pio; Coro Infantojuvenil da Escola Olimpio Catão (São José dos Campos).</dd></div>
+        <div><dt>Já regeu</dt><dd>Orquestra Acadêmica da UNESP, Orquestra Jovem do Estado de São Paulo, Orquestra Joseense, Camerata e Coral Caiçara, Orquestra Jovem da UNISANTOS, Banda Jovem do Estado de São Paulo e orquestras dos festivais de Gramado, Curitiba, Brasília e Indaiatuba.</dd></div>
+      </dl>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="assist faixa" id="assistentes">
+  <div class="miolo">
+    <div class="assist-texto">
+      <h2>Aqui também se formam regentes</h2>
+      <div class="lead">
+        <p>Além dos solistas e dos músicos do conjunto, o projeto abre espaço para o treino de novos regentes. Reger só se aprende regendo, e a chance de estar à frente de um grupo é das mais difíceis de conseguir. Aqui, ela faz parte do projeto.</p>
+        <blockquote>“Aprendo muito, todos os dias, com meus alunos, que são meus amigos. Não me sinto exatamente um professor: ao lado deles, sou um aprendiz.”<cite>André Laitano</cite></blockquote>
+      </div>
+    </div>
+    <ul class="equipe">
+      <li><img src="img/tiago.jpg" width="760" height="760" loading="lazy" alt="Tiago Mateus, de costas para o público e mão erguida, regendo músicos e coro em um palco"><h3>Tiago Mateus</h3><p>Assistente</p><a href="https://www.instagram.com/tiago_mateus_arte/">@tiago_mateus_arte</a></li>
+      <li><img src="img/natalia.jpg" width="760" height="760" loading="lazy" alt="Natália Laurito de perfil, com a mão erguida, regendo músicos e coro"><h3>Natália Laurito</h3><p>Assistente</p><a href="https://www.instagram.com/natiql/">@natiql</a></li>
+      <li><img src="img/yunus.jpg" width="640" height="640" loading="lazy" alt="Retrato de Yunus Yahya"><h3>Yunus Yahya</h3><p>Assistente e produção</p><a href="https://www.instagram.com/yunus_domynus/">@yunus_domynus</a></li>
+    </ul>
+  </div>
+</section>
+
 <section class="etapas faixa" id="etapas">
   <div class="miolo">
     <div class="etapas-topo">
@@ -565,45 +648,6 @@ span[data-em-breve]{display:inline!important}div[data-em-breve]{display:grid!imp
       <p><b>Sem audição para entrar</b> Ela existe só para subir de grupo, e acontece de tempos em tempos. Não foi dessa vez? Você continua no seu lugar e tenta na próxima.</p>
     </div>
     <div class="acoes"><a class="btn btn-cheio btn-maior" href="#participar" data-tocar>Quero fazer parte</a></div>
-  </div>
-</section>
-
-<section class="aulas faixa" id="aulas">
-  <div class="miolo">
-    <div class="aulas-texto">
-      <h2>Aulas gratuitas de cordas</h2>
-      <div class="lead">
-        <p>Estamos organizando aulas gratuitas de violino, viola, violoncelo e contrabaixo a partir de 2027, para pessoas de todas as idades.</p>
-        <p>Não tem instrumento? Isso não vai impedir você de começar: estamos comprando instrumentos, do nosso próprio bolso e com a ajuda de doações, para você usar durante as aulas.</p>
-      </div>
-    </div>
-    <div class="escolha" role="group" aria-label="Escolha o instrumento">
-      <button type="button" data-inst="violino" aria-pressed="true">Violino</button><button type="button" data-inst="viola" aria-pressed="false">Viola</button><button type="button" data-inst="violoncelo" aria-pressed="false">Violoncelo</button><button type="button" data-inst="contrabaixo" aria-pressed="false">Contrabaixo</button>
-    </div>
-    <div class="braco" id="braco"></div>
-    <p class="dica">Escolha o instrumento e toque nas cordas para ouvir.</p>
-    <button class="grande grande-luz" id="abrir-aula" type="button" aria-expanded="false" aria-controls="form-aula"><span><b>Quero aula gratuita</b><i>Entre na lista de interesse. Os dias e horários serão definidos conforme a procura.</i></span><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16H27M18 7L27 16L18 25"/></svg></button>
-    <form class="form" id="form-aula" novalidate hidden>
-      <p class="form-intro">Esta é uma lista de interesse e ainda não garante a vaga. Entraremos em contato pelo WhatsApp.</p>
-      <div class="campo"><label for="a-nome">Nome de quem quer aprender</label><input id="a-nome" name="nome" autocomplete="name" required maxlength="120"></div>
-      <div class="campo"><label for="a-fone">WhatsApp com DDD</label><input id="a-fone" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required maxlength="30" placeholder="(11) 90000-0000"></div>
-      <div class="campo"><label for="a-idade">Idade</label><input id="a-idade" name="idade" type="number" inputmode="numeric" min="3" max="110" required></div>
-      <div class="campo"><label for="a-inst">Instrumento desejado</label><select id="a-inst" name="instrumento" required><option value="">Escolha</option><option>Violino</option><option>Viola</option><option>Violoncelo</option><option>Contrabaixo</option><option>Ainda não sei</option></select></div>
-      <fieldset class="campo inteiro"><legend>Já tem o instrumento?</legend><div class="fichas"><label class="ficha"><input type="radio" name="temInstrumento" value="Sim"><span>Sim</span></label><label class="ficha"><input type="radio" name="temInstrumento" value="Não" checked><span>Não</span></label></div></fieldset>
-      <fieldset class="campo inteiro"><legend>Em que dias você pode?</legend><div class="fichas"><label class="ficha"><input type="checkbox" name="dias" value="Segunda"><span>Segunda</span></label><label class="ficha"><input type="checkbox" name="dias" value="Terça"><span>Terça</span></label><label class="ficha"><input type="checkbox" name="dias" value="Quarta"><span>Quarta</span></label><label class="ficha"><input type="checkbox" name="dias" value="Quinta"><span>Quinta</span></label><label class="ficha"><input type="checkbox" name="dias" value="Sexta"><span>Sexta</span></label><label class="ficha"><input type="checkbox" name="dias" value="Sábado"><span>Sábado</span></label><label class="ficha"><input type="checkbox" name="dias" value="Domingo"><span>Domingo</span></label></div></fieldset>
-      <fieldset class="campo inteiro"><legend>Em que períodos?</legend><div class="fichas"><label class="ficha"><input type="checkbox" name="periodos" value="Manhã"><span>Manhã</span></label><label class="ficha"><input type="checkbox" name="periodos" value="Tarde"><span>Tarde</span></label><label class="ficha"><input type="checkbox" name="periodos" value="Noite"><span>Noite</span></label></div></fieldset>
-      <div class="responsavel inteiro" id="a-resp" hidden>
-        <p>Como a pessoa é menor de 18 anos, precisamos do contato do responsável.</p>
-        <div class="campo"><label for="a-rnome">Nome do responsável</label><input id="a-rnome" name="responsavel" maxlength="120"></div>
-        <div class="campo"><label for="a-rfone">WhatsApp do responsável</label><input id="a-rfone" name="responsavelWhatsapp" type="tel" inputmode="tel" maxlength="30"></div>
-      </div>
-      <div class="mel" aria-hidden="true"><label>Não preencha<input name="site" tabindex="-1" autocomplete="off"></label></div>
-      <label class="aceite inteiro"><input type="checkbox" id="a-aceite" required><span id="a-aceite-texto">Autorizo o projeto a guardar estes dados para organizar as aulas e falar comigo. Posso pedir para apagar quando quiser.</span></label>
-      <p class="erro inteiro" id="a-erro" role="alert" hidden></p>
-      <button class="pix-copiar inteiro" id="a-enviar" type="submit"><b>Entrar na lista</b></button>
-      <p class="duvida inteiro">Ficou com dúvida? <a href="https://wa.me/5513991700808?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Solistas%20em%20Cena%20S%C3%A3o%20Paulo.">Pergunte no WhatsApp</a></p>
-    </form>
-    <div class="form pronto" id="aula-pronto" hidden tabindex="-1"><h3 id="p-titulo"></h3><p id="p-texto"></p><a class="pix-copiar" id="p-zap" href="https://wa.me/5513991700808"><b>Abrir o WhatsApp</b></a></div>
   </div>
 </section>
 
@@ -677,55 +721,6 @@ span[data-em-breve]{display:inline!important}div[data-em-breve]{display:grid!imp
   </div>
 </section>
 
-<section class="quem faixa" id="instituto">
-  <div class="miolo">
-    <div class="instituto">
-      <img class="instituto-logo" src="img/instituto.jpg" width="560" height="560" loading="lazy" alt="Logotipo do Instituto Padre Pio, com o retrato de Padre Pio">
-      <div class="instituto-texto">
-        <h2>Um projeto do Instituto Padre Pio</h2>
-        <p class="instituto-nome">Missão Chagas &amp; Rosas</p>
-        <p class="lead">O Solistas em Cena é realizado pelo Instituto Padre Pio – Missão Chagas &amp; Rosas, uma instituição dedicada à formação artística e à transformação social por meio da música, promovendo o acesso à cultura, o desenvolvimento de talentos e a integração entre diferentes gerações.</p>
-        <p>Por meio de orquestras, corais, projetos culturais e experiências de aprendizagem musical, o Instituto cria oportunidades para crianças, adolescentes, jovens, adultos e pessoas idosas, respeitando diferentes trajetórias, conhecimentos e níveis de desenvolvimento artístico.</p>
-        <ul class="pilares"><li>Formação artística</li><li>Integração entre gerações</li><li>Inclusão</li><li>Cultura</li></ul>
-        <a class="btn btn-cheio" href="https://institutopio.com.br/">Conheça o Instituto</a>
-      </div>
-    </div>
-    <div class="maestro" id="maestro">
-    <figure>
-      <img src="img/maestro.jpg" width="760" height="949" alt="Maestro André Laitano, de terno escuro e óculos, segurando a batuta">
-      <figcaption><strong>André Laitano</strong>Regente, arranjador e pesquisador em Musicologia<br><a href="https://www.instagram.com/andrelaitanooficial/">@andrelaitanooficial</a></figcaption>
-    </figure>
-    <div class="quem-texto">
-      <h2>Maestro</h2>
-      <blockquote>É um projeto que nasce de um desejo pessoal — uma forma de retribuir e agradecer a todos os músicos que contribuíram (e ainda contribuem) com a minha formação como regente.</blockquote>
-      <p style="max-width:38em">Atua entre São Paulo e o Vale do Paraíba à frente de orquestras, corais e projetos que aproximam o público da música de concerto.</p>
-      <dl class="bio">
-        <div><dt>Formação</dt><dd>Licenciatura em Música (UNISANTOS), bacharelado em Regência e mestrado em Musicologia (UNESP), doutorando em Musicologia (USP).</dd></div>
-        <div><dt>Hoje</dt><dd>Coral Saúde (São Paulo); Projeto Solistas em Cena, Camerata de Cordas (São Paulo); coordenador do Laboratório de Cordas do Instituto Padre Pio; Coro Infantojuvenil da Escola Olimpio Catão (São José dos Campos).</dd></div>
-        <div><dt>Já regeu</dt><dd>Orquestra Acadêmica da UNESP, Orquestra Jovem do Estado de São Paulo, Orquestra Joseense, Camerata e Coral Caiçara, Orquestra Jovem da UNISANTOS, Banda Jovem do Estado de São Paulo e orquestras dos festivais de Gramado, Curitiba, Brasília e Indaiatuba.</dd></div>
-      </dl>
-    </div>
-    </div>
-  </div>
-</section>
-
-<section class="assist faixa" id="assistentes">
-  <div class="miolo">
-    <div class="assist-texto">
-      <h2>Aqui também se formam regentes</h2>
-      <div class="lead">
-        <p>Além dos solistas e dos músicos do conjunto, o projeto abre espaço para o treino de novos regentes. Reger só se aprende regendo, e a chance de estar à frente de um grupo é das mais difíceis de conseguir. Aqui, ela faz parte do projeto.</p>
-        <blockquote>“Aprendo muito, todos os dias, com meus alunos, que são meus amigos. Não me sinto exatamente um professor: ao lado deles, sou um aprendiz.”<cite>André Laitano</cite></blockquote>
-      </div>
-    </div>
-    <ul class="equipe">
-      <li><img src="img/tiago.jpg" width="760" height="760" loading="lazy" alt="Tiago Mateus, de costas para o público e mão erguida, regendo músicos e coro em um palco"><h3>Tiago Mateus</h3><p>Assistente</p><a href="https://www.instagram.com/tiago_mateus_arte/">@tiago_mateus_arte</a></li>
-      <li><img src="img/natalia.jpg" width="760" height="760" loading="lazy" alt="Natália Laurito de perfil, com a mão erguida, regendo músicos e coro"><h3>Natália Laurito</h3><p>Assistente</p><a href="https://www.instagram.com/natiql/">@natiql</a></li>
-      <li><img src="img/yunus.jpg" width="640" height="640" loading="lazy" alt="Retrato de Yunus Yahya"><h3>Yunus Yahya</h3><p>Assistente e produção</p><a href="https://www.instagram.com/yunus_domynus/">@yunus_domynus</a></li>
-    </ul>
-  </div>
-</section>
-
 <section class="onde faixa" id="onde">
   <div class="miolo">
     <div>
@@ -744,6 +739,22 @@ span[data-em-breve]{display:inline!important}div[data-em-breve]{display:grid!imp
       <div><dt>Instagram do projeto</dt><dd><a href="https://www.instagram.com/solistas_em_cena/">@solistas_em_cena</a></dd></div>
       <div><dt>Instagram do maestro</dt><dd><a href="https://www.instagram.com/andrelaitanooficial/">@andrelaitanooficial</a></dd></div>
     </dl>
+  </div>
+</section>
+
+<section class="quem faixa" id="instituto">
+  <div class="miolo">
+    <div class="instituto">
+      <img class="instituto-logo" src="img/instituto.jpg" width="560" height="560" loading="lazy" alt="Logotipo do Instituto Padre Pio, com o retrato de Padre Pio">
+      <div class="instituto-texto">
+        <h2>Um projeto do Instituto Padre Pio</h2>
+        <p class="instituto-nome">Missão Chagas &amp; Rosas</p>
+        <p class="lead">O Solistas em Cena é realizado pelo Instituto Padre Pio – Missão Chagas &amp; Rosas, uma instituição dedicada à formação artística e à transformação social por meio da música, promovendo o acesso à cultura, o desenvolvimento de talentos e a integração entre diferentes gerações.</p>
+        <p>Por meio de orquestras, corais, projetos culturais e experiências de aprendizagem musical, o Instituto cria oportunidades para crianças, adolescentes, jovens, adultos e pessoas idosas, respeitando diferentes trajetórias, conhecimentos e níveis de desenvolvimento artístico.</p>
+        <ul class="pilares"><li>Formação artística</li><li>Integração entre gerações</li><li>Inclusão</li><li>Cultura</li></ul>
+        <a class="btn btn-cheio" href="https://institutopio.com.br/">Conheça o Instituto</a>
+      </div>
+    </div>
   </div>
 </section>
 </main>
