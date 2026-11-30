@@ -236,6 +236,12 @@ button.grande[aria-expanded="true"] svg{transform:rotate(90deg)}
   .e2::after{display:none}
 }
 
+[data-em-breve]{display:none}
+.breve h3{margin-bottom:.6rem}
+.breve p{color:#ecdccb;line-height:1.5;max-width:34em}
+.breve-acoes{display:grid;gap:.8rem;justify-items:center}
+.breve-acoes .pix-copiar{width:100%;text-decoration:none}
+
 /* doação */
 .doar{background:radial-gradient(50rem 40rem at 0% 0%,#f8f0e2,transparent 66%),linear-gradient(120deg,#e7c79a 0%,#e7c79a 52%,#d4a27a 100%)}
 .doar .miolo{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(2.5rem,6vw,5rem);align-items:start}
@@ -367,8 +373,9 @@ blockquote{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.42;color:var(--co
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 
-/* DOAÇÃO OCULTA por enquanto: para mostrar de novo, apague as duas linhas abaixo */
+/* DOAÇÕES "EM BREVE": para ativar o Pix e os botões de doação, apague as três linhas abaixo */
 [data-doacao]{display:none!important}
+span[data-em-breve]{display:inline!important}div[data-em-breve]{display:grid!important}
 .atalhos{grid-template-columns:1fr!important}
 </style>
 </head>
@@ -558,12 +565,12 @@ blockquote{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.42;color:var(--co
   </div>
 </section>
 
-<section class="doar faixa" id="doar" data-doacao>
+<section class="doar faixa" id="doar">
   <div class="miolo">
     <div class="doar-texto">
       <h2>Nem os músicos nem o maestro recebem</h2>
-      <p class="lead">Não temos ajuda financeira de nada. Se você acredita nesta iniciativa, faça uma doação de qualquer valor.</p>
-      <div class="contador" id="contador" hidden><p class="contador-total" id="contador-total"></p><p id="contador-texto"></p></div>
+      <p class="lead">Não temos ajuda financeira de nada. <span data-doacao>Se você acredita nesta iniciativa, faça uma doação de qualquer valor.</span><span data-em-breve>Em breve, você poderá apoiar com uma doação de qualquer valor.</span></p>
+      <div class="contador" id="contador" hidden data-doacao><p class="contador-total" id="contador-total"></p><p id="contador-texto"></p></div>
     </div>
     <div class="precisa">
       <p class="lead">Estamos precisando de:</p>
@@ -600,7 +607,11 @@ blockquote{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.42;color:var(--co
         </li>
       </ul>
     </div>
-    <div class="pix" id="pix">
+    <div class="pix breve" data-em-breve>
+      <div><h3>Doações em breve</h3><p>Estamos preparando tudo para receber a sua ajuda. Enquanto isso, a melhor forma de apoiar é vir tocar com a gente e compartilhar o projeto.</p></div>
+      <div class="breve-acoes"><a class="pix-copiar" href="#participar" data-tocar><b>Quero tocar</b></a><a class="pix-zap" href="https://www.instagram.com/solistas_em_cena/">Siga @solistas_em_cena</a></div>
+    </div>
+    <div class="pix" id="pix" data-doacao>
       <div class="pix-chave">
         <h3>Doe por Pix</h3>
         <p>Chave (e-mail)</p>
