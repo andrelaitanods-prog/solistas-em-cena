@@ -952,7 +952,7 @@ span[data-em-breve]{display:inline!important}div[data-em-breve]{display:grid!imp
     el('path',{'class':'estante',d:'M-13 25H13',fill:'none'},g);
   }
   var cx=450,cy=455;
-  el('path',{'class':'feixe',d:'M338 0L278 404A64 20 0 0 0 406 404L380 0Z'},pl);
+  el('path',{'class':'feixe',d:'M356 0L296 460A64 20 0 0 0 424 460L398 0Z'},pl);
   var coro=el('g',{'class':'coro'},pl),i=0;
   [[170,6],[252,9],[334,12]].forEach(function(f){
     for(var k=0;k<f[1];k++){
@@ -967,8 +967,8 @@ span[data-em-breve]{display:inline!important}div[data-em-breve]{display:grid!imp
   el('rect',{'class':'podio',x:428,y:425,width:44,height:44,rx:5},pl);
   el('text',{'class':'rotulo',x:450,y:499},pl,'Regente');
   var solo=el('g',{'class':'solista'},pl);
-  cadeira(solo,342,402,180,0);
-  el('text',{'class':'rotulo',x:330,y:462},pl,'Solista');
+  cadeira(solo,360,458,180,0);
+  el('text',{'class':'rotulo',x:360,y:499},pl,'Solista');
   var bts=[].slice.call(document.querySelectorAll('.caminho'));
   bts.forEach(function(b){b.addEventListener('click',function(){
     pl.setAttribute('data-modo',b.getAttribute('data-modo'));
