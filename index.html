@@ -287,9 +287,24 @@ button.grande[aria-expanded="true"] svg{transform:rotate(90deg)}
 .falta span{text-align:center}
 /* figurinhas: ficam paradas e reagem quando o mouse passa (ou ao tocar) */
 .falta svg{transform-origin:50% 100%}
-.falta li.pula svg{animation:boing .85s linear}
+.falta li:nth-child(1) svg{transform-origin:50% 100%}.falta li:nth-child(4) svg{transform-origin:50% 60%}.rec{transform-box:fill-box}
+.falta li:nth-child(1).pula svg{animation:pendulo 1s cubic-bezier(.36,0,.2,1)}
+.falta li:nth-child(2).pula svg{animation:pulo .75s cubic-bezier(.3,0,.3,1)}
+.falta li:nth-child(3).pula svg{animation:vibra .7s linear}
+.falta li:nth-child(4).pula svg{animation:zoom .7s cubic-bezier(.2,.9,.3,1.2)}
+.falta li:nth-child(4).pula .rec{animation:grava .7s steps(1) }
+.falta li:nth-child(5).pula svg{animation:boing .85s linear}
+.falta li:nth-child(6).pula svg{animation:chacoalha .8s linear}
+@keyframes pendulo{0%,100%{transform:none}15%{transform:rotate(-7deg)}35%{transform:rotate(5deg)}55%{transform:rotate(-3deg)}75%{transform:rotate(1.4deg)}90%{transform:rotate(-.5deg)}}
+@keyframes pulo{0%,100%{transform:none}15%{transform:scale(1.12,.86)}40%{transform:translateY(-16%) scale(.94,1.08)}62%{transform:translateY(0) scale(1.1,.9)}78%{transform:scale(.97,1.03)}}
+@keyframes vibra{0%,100%{transform:none}10%{transform:translateX(-3px) scale(1.03)}20%{transform:translateX(3px)}30%{transform:translateX(-2.5px) scale(1.02)}40%{transform:translateX(2.5px)}50%{transform:translateX(-2px)}60%{transform:translateX(1.5px)}70%{transform:translateX(-1px)}85%{transform:translateX(.5px)}}
+@keyframes zoom{0%,100%{transform:none}30%{transform:scale(1.14) rotate(-3deg)}55%{transform:scale(.97) rotate(1deg)}}
+@keyframes grava{0%,50%{opacity:0}25%,75%,100%{opacity:1}}
+@keyframes chacoalha{0%,100%{transform:none}8%{transform:rotate(2.5deg)}16%{transform:rotate(-2.5deg)}24%{transform:rotate(2deg)}32%{transform:rotate(-2deg)}42%{transform:rotate(1.4deg)}52%{transform:rotate(-1deg)}64%{transform:rotate(.6deg)}78%{transform:rotate(-.3deg)}}
 @keyframes boing{0%{transform:scale(1,1)}12%{transform:scale(1.1,.88)}28%{transform:scale(.9,1.12) translateY(-9%) rotate(-4deg)}44%{transform:scale(1.05,.95) rotate(3deg)}60%{transform:scale(.97,1.03) rotate(-1.5deg)}76%{transform:scale(1.015,.985) rotate(.6deg)}100%{transform:scale(1,1)}}
 .pula .folha-sai{animation:salta .85s cubic-bezier(.2,.9,.3,1.3)}
+.pula .papel{animation:levanta .7s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes levanta{0%,100%{transform:none}40%{transform:translateY(-8px) rotate(-2deg)}}
 @keyframes salta{0%,100%{transform:none}40%{transform:translateY(-28px) rotate(-6deg)}}
 .lapis{transform-origin:178px 186px}
 .pula .lapis{animation:escreve .3s ease-in-out 3}
@@ -721,7 +736,7 @@ blockquote{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.42;color:var(--co
           <p>para ensinar pessoas de todas as idades</p>
         </li>
         <li class="instrumentos">
-          <svg viewBox="0 0 400 190" aria-hidden="true" fill="none" stroke="#382116" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M128 108L98 184M128 108L158 184M128 108V184"/><rect x="72" y="46" width="104" height="62" rx="14" fill="#382116"/><path d="M176 66L210 48V106L176 88Z" fill="#382116"/><circle cx="98" cy="28" r="17" fill="#382116"/><circle cx="142" cy="24" r="21" fill="#382116"/><circle cx="98" cy="28" r="5" fill="#e7c79a" stroke="none"/><circle cx="142" cy="24" r="6" fill="#e7c79a" stroke="none"/><circle cx="92" cy="64" r="6" fill="#ff5f7a" stroke="none"/><path d="M300 118V184M268 184H332M270 74V82A30 30 0 0 0 330 82V74"/><rect x="282" y="14" width="36" height="78" rx="18" fill="#382116"/><path d="M290 34H310M290 48H310M290 62H310" stroke="#e7c79a" stroke-width="3.5"/></svg>
+          <svg viewBox="0 0 400 190" aria-hidden="true" fill="none" stroke="#382116" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M128 108L98 184M128 108L158 184M128 108V184"/><rect x="72" y="46" width="104" height="62" rx="14" fill="#382116"/><path d="M176 66L210 48V106L176 88Z" fill="#382116"/><circle cx="98" cy="28" r="17" fill="#382116"/><circle cx="142" cy="24" r="21" fill="#382116"/><circle cx="98" cy="28" r="5" fill="#e7c79a" stroke="none"/><circle cx="142" cy="24" r="6" fill="#e7c79a" stroke="none"/><circle class="rec" cx="92" cy="64" r="6" fill="#ff5f7a" stroke="none"/><path d="M300 118V184M268 184H332M270 74V82A30 30 0 0 0 330 82V74"/><rect x="282" y="14" width="36" height="78" rx="18" fill="#382116"/><path d="M290 34H310M290 48H310M290 62H310" stroke="#e7c79a" stroke-width="3.5"/></svg>
           <span>Materiais de audiovisual</span>
           <p>para documentar o projeto</p>
         </li>
