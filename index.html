@@ -281,6 +281,28 @@ button.grande[aria-expanded="true"] svg{transform:rotate(90deg)}
 .falta .instrumentos span{line-height:1.12;text-wrap:balance}
 .falta .instrumentos+.instrumentos svg{max-width:17rem}
 .falta .instrumentos p{text-wrap:balance;font-size:1.18rem;font-weight:500}
+.falta .papelaria{grid-column:1/-1;gap:.7rem;text-align:center}
+.falta .papelaria svg{max-width:15rem}
+.falta li p{font-size:1.1rem;font-weight:500;text-align:center;text-wrap:balance}
+.falta span{text-align:center}
+/* figurinhas levemente animadas */
+.falta svg{animation:balanca 5.5s ease-in-out infinite;transform-origin:50% 100%}
+.falta li:nth-child(2) svg{animation-duration:6.2s;animation-delay:-1.4s}
+.falta li:nth-child(3) svg{animation-name:flutua;animation-duration:4.8s;animation-delay:-.6s}
+.falta li:nth-child(4) svg{animation-duration:6.8s;animation-delay:-2.6s}
+.falta li:nth-child(5) svg{animation-name:flutua;animation-duration:5.2s;animation-delay:-3.1s}
+.falta li:nth-child(6) svg{animation-duration:7.2s;animation-delay:-.9s}
+.falta li:nth-child(7) svg{animation:none}
+@keyframes balanca{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+@keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.folha-sai{animation:sai 4.6s ease-in-out infinite}
+@keyframes sai{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.lapis{transform-origin:178px 186px;animation:escreve 2.8s ease-in-out infinite}
+@keyframes escreve{0%,100%{transform:rotate(0) translateX(0)}25%{transform:rotate(-4deg) translateX(-3px)}50%{transform:rotate(1deg) translateX(-6px)}75%{transform:rotate(-3deg) translateX(-2px)}}
+.borracha{transform-origin:236px 159px;animation:esfrega 3.6s ease-in-out infinite}
+@keyframes esfrega{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+.papel{animation:flutua 6s ease-in-out infinite;animation-delay:-2s}
+
 .pix{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:1.1rem clamp(1.5rem,4vw,3rem);align-items:center;padding:clamp(1.5rem,3.6vw,2.75rem) clamp(1.35rem,4vw,3.25rem);border-radius:2rem;color:#fff;background:linear-gradient(100deg,#2a0710,#75051f 60%,#900a2d);box-shadow:0 30px 70px -34px rgba(56,33,22,.95);scroll-margin-top:6rem}
 .pix h3{font:800 clamp(1.9rem,4.2vw,3.2rem)/1.02 var(--titulo);letter-spacing:-.028em;margin-bottom:.8rem}
 .pix-chave p{color:#ecdccb;line-height:1.4}
@@ -313,9 +335,12 @@ button.grande[aria-expanded="true"] svg{transform:rotate(90deg)}
   .doar-texto{grid-column:1/-1;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);column-gap:clamp(2.5rem,6vw,5rem);align-content:start}
   .doar-texto h2{grid-row:1/4}
   .precisa{grid-column:1/-1}
-  .falta{grid-template-columns:minmax(0,.8fr) minmax(0,.8fr) minmax(0,1.5fr) minmax(0,1.1fr);align-items:stretch}
+  .falta{grid-template-columns:repeat(12,minmax(0,1fr));align-items:stretch}
+  .falta>li:nth-child(1),.falta>li:nth-child(2){grid-column:span 2}.falta>li:nth-child(3){grid-column:span 5}.falta>li:nth-child(4){grid-column:span 3}
+  .falta>li:nth-child(5){grid-column:span 3}.falta>li:nth-child(6){grid-column:span 4}.falta>li:nth-child(7){grid-column:span 5}
   .falta li,.falta .instrumentos{grid-column:auto;grid-template-rows:9.5rem auto;align-content:start;align-items:end;gap:1rem}
-  .falta .instrumentos{grid-template-rows:9.5rem auto auto}
+  .falta .instrumentos,.falta .armarios,.falta .papelaria{grid-template-rows:9.5rem auto auto}
+  .falta li>p{align-self:start;font-size:1.08rem;line-height:1.4;margin-top:-.5rem}
   .falta li>span{align-self:start;font-size:clamp(1.3rem,1.75vw,1.6rem);text-align:center;line-height:1.12}
   .falta li svg{height:100%;max-height:9.5rem;width:auto;max-width:100%;margin:0}
   .falta .instrumentos svg,.falta .instrumentos+.instrumentos svg{max-width:100%;margin:0}
@@ -704,6 +729,44 @@ blockquote{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.42;color:var(--co
           <svg viewBox="0 0 400 190" aria-hidden="true" fill="none" stroke="#382116" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M128 108L98 184M128 108L158 184M128 108V184"/><rect x="72" y="46" width="104" height="62" rx="14" fill="#382116"/><path d="M176 66L210 48V106L176 88Z" fill="#382116"/><circle cx="98" cy="28" r="17" fill="#382116"/><circle cx="142" cy="24" r="21" fill="#382116"/><circle cx="98" cy="28" r="5" fill="#e7c79a" stroke="none"/><circle cx="142" cy="24" r="6" fill="#e7c79a" stroke="none"/><circle cx="92" cy="64" r="6" fill="#ff5f7a" stroke="none"/><path d="M300 118V184M268 184H332M270 74V82A30 30 0 0 0 330 82V74"/><rect x="282" y="14" width="36" height="78" rx="18" fill="#382116"/><path d="M290 34H310M290 48H310M290 62H310" stroke="#e7c79a" stroke-width="3.5"/></svg>
           <span>Materiais de audiovisual</span>
           <p>para documentar o projeto</p>
+        </li>
+        <li class="pastas">
+          <svg viewBox="0 0 190 220" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+            <g class="folha-sai"><rect x="52" y="14" width="96" height="124" rx="4" fill="#f8f5ef" stroke="#382116" stroke-width="5"/>
+            <path d="M66 38H134M66 45H134M66 52H134M66 59H134M66 66H134M66 92H134M66 99H134M66 106H134M66 113H134M66 120H134" stroke="#382116" stroke-width="2"/>
+            <ellipse cx="84" cy="59" rx="6" ry="4.5" transform="rotate(-20 84 59)" fill="#382116"/><path d="M89.5 57V30" stroke="#382116" stroke-width="3"/>
+            <ellipse cx="112" cy="106" rx="6" ry="4.5" transform="rotate(-20 112 106)" fill="#382116"/><path d="M117.5 104V77" stroke="#382116" stroke-width="3"/></g>
+            <path d="M18 88H74L84 76H172V206H18Z" fill="#382116" stroke="#382116" stroke-width="6"/>
+            <rect x="66" y="132" width="58" height="24" rx="5" fill="#e7c79a"/>
+            <path d="M76 144H114" stroke="#382116" stroke-width="3"/>
+          </svg>
+          <span>Pastas de partitura</span>
+        </li>
+        <li class="armarios">
+          <svg viewBox="0 0 190 220" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="24" y="10" width="142" height="190" rx="10" fill="#382116"/>
+            <path d="M95 22V188" stroke="#e7c79a" stroke-width="3"/>
+            <rect x="36" y="22" width="48" height="166" rx="5" fill="none" stroke="#e7c79a" stroke-width="2.5" opacity=".55"/>
+            <rect x="106" y="22" width="48" height="166" rx="5" fill="none" stroke="#e7c79a" stroke-width="2.5" opacity=".55"/>
+            <path d="M86 98V116M104 98V116" stroke="#e7c79a" stroke-width="5"/>
+            <g fill="#e7c79a"><path d="M60 52C67 52 70 57 69 63C68.5 66 66.5 67.5 66.5 70.5C66.5 73.5 71 76 71.5 83C72 92 67 96 60 96C53 96 48 92 48.5 83C49 76 53.5 73.5 53.5 70.5C53.5 67.5 51.5 66 51 63C50 57 53 52 60 52Z"/><path d="M58.6 30H61.4L61.8 54H58.2Z"/><circle cx="60" cy="29" r="3"/></g>
+            <g fill="#e7c79a"><path d="M130 48C138 48 142 54 141 61C140.5 65 138 67 138 70.5C138 74 143.5 77 144 85C144.5 96 138 101 130 101C122 101 115.5 96 116 85C116.5 77 122 74 122 70.5C122 67 119.5 65 119 61C118 54 122 48 130 48Z"/><path d="M128.4 26H131.6L132 50H128Z"/><circle cx="130" cy="25" r="3.4"/><path d="M130 101V112" stroke="#e7c79a" stroke-width="2.5"/></g>
+            <path d="M36 200V212M154 200V212" stroke="#382116" stroke-width="7"/>
+          </svg>
+          <span>Armários</span>
+          <p>para guardar os instrumentos</p>
+        </li>
+        <li class="papelaria">
+          <svg viewBox="0 0 300 190" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+            <g class="papel"><rect x="28" y="40" width="112" height="140" rx="4" fill="#f8f5ef" stroke="#382116" stroke-width="5" transform="rotate(-6 84 110)"/>
+            <rect x="40" y="30" width="112" height="140" rx="4" fill="#f8f5ef" stroke="#382116" stroke-width="5"/>
+            <path d="M56 62H136M56 80H136M56 98H136M56 116H120M56 134H128" stroke="#382116" stroke-width="3" opacity=".55"/></g>
+            <g class="lapis"><path d="M176 158L244 30L264 41L196 169Z" fill="#382116"/><path d="M196 169L176 158L178 186Z" fill="#e7c79a"/><path d="M178 186L177.4 178L184 181.5Z" fill="#382116"/>
+            <path d="M244 30L250 19Q254 13 260 16L267 20Q272 24 269 30L264 41Z" fill="#ff5f7a"/><path d="M241 36L262 47" stroke="#e7c79a" stroke-width="5"/></g>
+            <g class="borracha"><rect x="196" y="140" width="80" height="38" rx="9" fill="#ff5f7a" transform="rotate(8 236 159)"/><rect x="236" y="140" width="40" height="38" rx="9" fill="#382116" transform="rotate(8 236 159)" opacity=".9"/></g>
+          </svg>
+          <span>Papelaria</span>
+          <p>folhas, lápis e borracha</p>
         </li>
       </ul>
     </div>
